@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "LOVEDBOT",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
+    "ip": "lovemc.mineserver.uno",
     "port": 25565,
-    "version": "1.20.1",
+    "version": "26.1.2",
     "try-creative": false
   },
   "position": {
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "💖 LoveMC Tip: Protect your base with claims!",
+        "📦 Visit /shop for amazing items!",
+        "💰 Sell your items with /shop to earn money."
       ]
     },
     "chat-log": true,
